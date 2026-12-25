@@ -25,5 +25,4 @@ The system:
 
 ## LLM assisted RAG for improved response generation:
 ### Architecture
-![]()
-
+![https://github.com/Unknownerror-404/Retrieval-Augmented-Generation/tree/main/assets/RAG_Flow.svg]{Conceptual diagram of the flow of query and documents to a responsive LLM.}
