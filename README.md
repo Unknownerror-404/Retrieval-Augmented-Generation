@@ -23,24 +23,7 @@ The system:
 6. Generates concise answers using an LLM
 7. Writes predictions to a CSV submission file
 
----
+## LLM assisted RAG for improved response generation:
+### Architecture
+![]()
 
-## Architecture
-
-```text
-
-PDFs
-  ↓
-Chunking
-  ↓
-Embeddings (E5)
-  ↓
-FAISS Index + BM25
-  ↓
-Hybrid Retrieval
-  ↓
-Cross-Encoder Reranking
-  ↓
-LLM Answer Generation (Qwen)
-  ↓
-submission.csv
